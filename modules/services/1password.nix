@@ -11,4 +11,6 @@
   ];
 
   programs.ssh.startAgent = false;
+
+  environment.sessionVariables.SSH_AUTH_SOCK = "${config.users.users.pivatto.home}/.1password/agent.sock";
 }

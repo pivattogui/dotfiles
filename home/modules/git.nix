@@ -21,6 +21,10 @@
       user.signingkey = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMTFatDlhYMwwYg+oad7tSthJi7LBho/8FF5Vwvls+bv";
       gpg.format = "ssh";
       "gpg.ssh".program = "${pkgs._1password-gui}/bin/op-ssh-sign";
+
+      url = {
+        "git@github.com:" = { insteadOf = [ "https://github.com/" "http://github.com/" ]; };
+      };
     };
   };
 }

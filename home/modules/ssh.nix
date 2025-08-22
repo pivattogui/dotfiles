@@ -4,6 +4,7 @@
     matchBlocks = {
       "*" = {
         identityAgent = "~/.1password/agent.sock";
+        identitiesOnly = true;
       };
     };
   };

@@ -7,6 +7,7 @@
     ./modules/gnome.nix
     ./modules/dev.nix
     ./modules/ghostty.nix
+    ./modules/gh.nix
     ./modules/ssh.nix
   ];
 
@@ -20,6 +21,8 @@
   home.sessionVariables = { EDITOR = "zeditor"; };
   home.sessionVariables.TERMINAL = "ghostty";
 
+  home.sessionVariables.SSH_AUTH_SOCK = "${config.home.homeDirectory}/.1password/agent.sock";
+
   home.file.".XCompose".text = ''
     include "%L"
     <dead_acute> <c> : "ç" U00E7
@@ -27,4 +30,3 @@
   '';
   home.sessionVariables.XCOMPOSEFILE = "${config.home.homeDirectory}/.XCompose";
 }
-
