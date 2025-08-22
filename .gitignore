@@ -1,0 +1,34 @@
+# Nix / NixOS
+result
+result-*
+.direnv/
+.nix-*
+
+# Home Manager backups
+*.backup
+
+# Logs and caches
+*.log
+.cache/
+
+# Editors / IDEs
+.vscode/
+.idea/
+.zed/
+*.code-workspace
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Node / JS (just in case)
+node_modules/
+
+# Secrets (keep plaintext out of VCS)
+secrets/
+*.agekey
+*.key
+*.pem
+.env
+.env.*
